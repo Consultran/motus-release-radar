@@ -1,9 +1,9 @@
 {
-  "lastCheckedAt": "2026-11-25T23:53:53.438Z",
+  "lastCheckedAt": "2026-12-02T06:20:46.217Z",
   "status": "ok",
   "current": {
-    "capturedAt": "2026-11-25T23:53:53.438Z",
-    "build": "Nov 25, 2026, 10:18:09 AM EST",
+    "capturedAt": "2026-12-02T06:20:46.217Z",
+    "build": "Nov 30, 2026, 2:55:22 PM EST",
     "webVersion": "1.1.38",
     "serverVersion": "1.2.66",
     "seederVersion": "100",
